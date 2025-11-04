@@ -1,0 +1,245 @@
+[
+  'Blue Top',
+  'Men Tshirt',
+  'Sleeveless Dress',
+  'Stylish Dress',
+  'Winter Top',
+  'Summer White Top',
+  'Madame Top For Women',
+  'Fancy Green Top',
+  'Sleeves Printed Top - White',
+  'Half Sleeves Top Schiffli Detailing - Pink',
+  'Frozen Tops For Kids',
+  'Full Sleeves Top Cherry - Pink',
+  'Printed Off Shoulder Top - White',
+  'Sleeves Top and Short - Blue & Pink',
+  'Little Girls Mr. Panda Shirt',
+  'Sleeveless Unicorn Patch Gown - Pink',
+  'Cotton Mull Embroidered Dress',
+  'Blue Cotton Indie Mickey Dress',
+  'Long Maxi Tulle Fancy Dress Up Outfits -Pink',
+  'Sleeveless Unicorn Print Fit & Flare Net Dress - Multi',
+  'Colour Blocked Shirt – Sky Blue',
+  'Pure Cotton V-Neck T-Shirt',
+  'Green Side Placket Detail T-Shirt',
+  'Premium Polo T-Shirts',
+  'Pure Cotton Neon Green Tshirt',
+  'Soft Stretch Jeans',
+  'Regular Fit Straight Jeans',
+  'Grunt Blue Slim Fit Jeans',
+  'Rose Pink Embroidered Maxi Dress',
+  'Cotton Silk Hand Block Print Saree',
+  'Rust Red Linen Saree',
+  'Beautiful Peacock Blue Cotton Linen Saree',
+  'Lace Top For Women',
+  'GRAPHIC DESIGN MEN T SHIRT - BLUE',
+  'Blue Top',
+  'Men Tshirt',
+  'Rs. 1000',
+  'Stylish Dress',
+  'Winter Top',
+  'Summer White Top'
+]
+[
+  {
+    prodName: 'Blue Top',
+    prodPrice: '500',
+    prodCartButton: locator('.productinfo').locator('.btn').first()
+  },
+  {
+    prodName: 'Men Tshirt',
+    prodPrice: '400',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(1)
+  },
+  {
+    prodName: 'Sleeveless Dress',
+    prodPrice: '1000',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(2)
+  },
+  {
+    prodName: 'Stylish Dress',
+    prodPrice: '1500',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(3)
+  },
+  {
+    prodName: 'Winter Top',
+    prodPrice: '600',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(4)
+  },
+  {
+    prodName: 'Summer White Top',
+    prodPrice: '400',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(5)
+  },
+  {
+    prodName: 'Madame Top For Women',
+    prodPrice: '1000',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(6)
+  },
+  {
+    prodName: 'Fancy Green Top',
+    prodPrice: '700',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(7)
+  },
+  {
+    prodName: 'Sleeves Printed Top - White',
+    prodPrice: '499',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(8)
+  },
+  {
+    prodName: 'Half Sleeves Top Schiffli Detailing - Pink',
+    prodPrice: '359',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(9)
+  },
+  {
+    prodName: 'Frozen Tops For Kids',
+    prodPrice: '278',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(10)
+  },
+  {
+    prodName: 'Full Sleeves Top Cherry - Pink',
+    prodPrice: '679',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(11)
+  },
+  {
+    prodName: 'Printed Off Shoulder Top - White',
+    prodPrice: '315',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(12)
+  },
+  {
+    prodName: 'Sleeves Top and Short - Blue & Pink',
+    prodPrice: '478',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(13)
+  },
+  {
+    prodName: 'Little Girls Mr. Panda Shirt',
+    prodPrice: '1200',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(14)
+  },
+  {
+    prodName: 'Sleeveless Unicorn Patch Gown - Pink',
+    prodPrice: '1050',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(15)
+  },
+  {
+    prodName: 'Cotton Mull Embroidered Dress',
+    prodPrice: '1190',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(16)
+  },
+  {
+    prodName: 'Blue Cotton Indie Mickey Dress',
+    prodPrice: '1530',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(17)
+  },
+  {
+    prodName: 'Long Maxi Tulle Fancy Dress Up Outfits -Pink',
+    prodPrice: '1600',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(18)
+  },
+  {
+    prodName: 'Sleeveless Unicorn Print Fit & Flare Net Dress - Multi',
+    prodPrice: '1100',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(19)
+  },
+  {
+    prodName: 'Colour Blocked Shirt – Sky Blue',
+    prodPrice: '849',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(20)
+  },
+  {
+    prodName: 'Pure Cotton V-Neck T-Shirt',
+    prodPrice: '1299',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(21)
+  },
+  {
+    prodName: 'Green Side Placket Detail T-Shirt',
+    prodPrice: '1000',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(22)
+  },
+  {
+    prodName: 'Premium Polo T-Shirts',
+    prodPrice: '1500',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(23)
+  },
+  {
+    prodName: 'Pure Cotton Neon Green Tshirt',
+    prodPrice: '850',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(24)
+  },
+  {
+    prodName: 'Soft Stretch Jeans',
+    prodPrice: '799',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(25)
+  },
+  {
+    prodName: 'Regular Fit Straight Jeans',
+    prodPrice: '1200',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(26)
+  },
+  {
+    prodName: 'Grunt Blue Slim Fit Jeans',
+    prodPrice: '1400',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(27)
+  },
+  {
+    prodName: 'Rose Pink Embroidered Maxi Dress',
+    prodPrice: '2300',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(28)
+  },
+  {
+    prodName: 'Cotton Silk Hand Block Print Saree',
+    prodPrice: '3000',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(29)
+  },
+  {
+    prodName: 'Rust Red Linen Saree',
+    prodPrice: '3500',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(30)
+  },
+  {
+    prodName: 'Beautiful Peacock Blue Cotton Linen Saree',
+    prodPrice: '5000',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(31)
+  },
+  {
+    prodName: 'Lace Top For Women',
+    prodPrice: '1400',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(32)
+  },
+  {
+    prodName: 'GRAPHIC DESIGN MEN T SHIRT - BLUE',
+    prodPrice: '1389',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(33)
+  },
+  {
+    prodName: 'Blue Top',
+    prodPrice: '500',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(34)
+  },
+  {
+    prodName: 'Men Tshirt',
+    prodPrice: '400',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(35)
+  },
+  {
+    prodName: 'Rs. 1000',
+    prodPrice: '1000',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(36)
+  },
+  {
+    prodName: 'Stylish Dress',
+    prodPrice: '1500',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(37)
+  },
+  {
+    prodName: 'Winter Top',
+    prodPrice: '600',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(38)
+  },
+  {
+    prodName: 'Summer White Top',
+    prodPrice: '400',
+    prodCartButton: locator('.productinfo').locator('.btn').nth(39)
+  }
+]
+46264

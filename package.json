@@ -1,0 +1,21 @@
+{
+  "name": "demoqa_fw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "demoQAchrome":"npx playwright test demoQA --project chromium",
+    "demoQAwebkit":"npx playwright test demoQA --project webkit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "allure-playwright": "^3.4.2"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
