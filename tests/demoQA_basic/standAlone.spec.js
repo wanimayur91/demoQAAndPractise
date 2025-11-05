@@ -5,7 +5,8 @@ test('test basic elements accessibility', async({browser})=>{
     const page = await context1.newPage();
     await page.goto("https://testautomationpractice.blogspot.com/");
 
-    await page.setInputFiles("#singleFileInput","../../data/Screenshot 2025-10-07 102403.png");    
+    // await page.setInputFiles("#singleFileInput","../../data/Screenshot 2025-10-07 102403.png");
+    await page.locator("#singleFileInput").setInputFiles("data\Screenshot 2025-10-07 102403.png");   
 })
 
 test('check ads are blocked by routing APIs', async({browser})=>{
